@@ -1,0 +1,48 @@
+Student Project Report
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+=============Example====================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2021-12-03      2.5     Wrote two program functions and two test functions
+2021-12-03      .5      Watched video on 
+=============Example====================
+Date       (hours)   Description of Work
+----------  ----------  ---------------------------------------------------------
+2026-05-30      2.0     Planned project idea and wrote project proposal
+2026-05-30      1.5     Designed program structure, functions, and CSV file format
+2026-05-31      2.0     Wrote calculation, average, status, and ranking functions
+2026-05-31      1.0     Created pytest test functions and tested program functions
+2026-05-31      1.5     Implemented CSV file loading and saving features
+2026-06-01      1.5     Developed add student and search student features
+2026-06-01      1.5     Developed edit student feature and input validation
+2026-06-01      1.5     Developed report generation and class statistics
+2026-06-06      1.5     Debugged program, fixed errors, and performed final testing
+
+Total Time: 14.0 Hours
+
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.
+
+Files Submitted:
+- project_report.txt
+- student_examination_management.py
+- test_student.py
+- students.csv

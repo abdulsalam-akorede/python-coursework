@@ -1,0 +1,71 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+Student Examination Management and Ranking System
+2. What real-world problem will your program address or help to solve?
+Many teachers spend a significant amount of time
+calculating students' total scores, averages, positions, 
+and pass or fail status after examinations.
+Performing these tasks manually can be time-consuming and may lead to calculation errors. 
+This program will help teachers manage examination records 
+efficiently by allowing them to enter student scores for multiple subjects,
+automatically calculate totals and averages, determine pass or fail status,.
+rank students according to their performance, and generate organized reports. 
+The program will store student records in CSV files so that information can be saved, retrieved, updated,
+and reused in the future. This will make the grading and reporting process faster, more accurate, and easier to manage.
+3. What will you learn from developing this program?
+How to read from and write to CSV files.
+How to organize a large program into multiple functions.
+How to sort data and rank students based on performance.
+How to process and analyze data using lists and dictionaries.
+How to validate user input.
+How to create reusable functions that return values.
+How to write and run automated tests using pytest.
+How to design a program that solves a real-world problem.
+4. What Python modules will your program use?
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+csv
+pytest
+os
+5. List the names of functions you will need?
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+    load_student_data()
+save_student_data()
+add_student()
+search_student()
+edit_student_record()
+calculate_total()
+calculate_average()
+determine_status()
+rank_students()
+generate_report()
+display_menu()
+main()
+
+6. List the names of the test functions you will write.
+
+test_calculate_total()
+test_calculate_average()
+test_determine_status()
+test_rank_students()
